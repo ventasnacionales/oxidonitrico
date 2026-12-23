@@ -274,14 +274,20 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                   <span class="font-label text-label-sm" data-design-text-token="label-sm">Presentación oficial</span>
                 </span>
 
-                <button type="button" id="toggle-mute-desktop" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Activar o silenciar sonido del video" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-brand-black text-on-brand-black border border-dark-outline-variant hover:bg-brand-red hover:border-brand-red active:scale-95 transition-transform duration-state-change ease-state-change">
-                  <span id="mute-icon-desktop" class="material-symbols-outlined text-title-lg" aria-hidden="true">volume_off</span>
-                </button>
+                <div class="flex items-center gap-gutter-sm">
+                  <button type="button" id="toggle-play-desktop" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Reproducir o pausar video" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-brand-black text-on-brand-black border border-dark-outline-variant hover:bg-brand-red hover:border-brand-red active:scale-95 transition-transform duration-state-change ease-state-change">
+                    <span id="play-icon-desktop" class="material-symbols-outlined text-title-lg" aria-hidden="true">pause</span>
+                  </button>
+
+                  <button type="button" id="toggle-mute-desktop" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Activar o silenciar sonido del video" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-brand-black text-on-brand-black border border-dark-outline-variant hover:bg-brand-red hover:border-brand-red active:scale-95 transition-transform duration-state-change ease-state-change">
+                    <span id="mute-icon-desktop" class="material-symbols-outlined text-title-lg" aria-hidden="true">volume_off</span>
+                  </button>
+                </div>
               </div>
 
               <!-- Floating Bottle Card inside Video Frame Bottom -->
               <div class="bg-brand-black border-t border-dark-outline-variant p-gutter-md flex items-center gap-gutter-md">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDo5T-r6p3O6VMcdBgFjOgyzFmn4nBXG5fnAieU1ftq83az_Nwg1IZD3nNZlgzePT0iX464NiTgPJ5I4gH3uGpqvX07IVDC8i6UtFR_LIrs4g31gQ-L3ZxQlSAsgrfNsr8JswWJFgDGvWg99dX9BRqsKwI3wkVW-e_r5AlUcnczVVds_hF50FuOqkStbqogpINyxnCEm0HZ94hisr1q0E91I819OLRwHhFavyydyXQWgpOOXJ55Al2t2S8C" alt="Frasco Piping Rock Nitric Oxide Max 3000 mg 120 cápsulas" class="w-20 h-20 object-contain rounded-md bg-brand-white p-gutter-xs shrink-0" data-stitch-original-src="bb3a5e9db72c56d9===../../uploads/frascoon-f0de35.png">
+                <img src="https://www.sotcarga.com/downloads/kaivie%20productos/frascoon.png" alt="Frasco Piping Rock Nitric Oxide Max 3000 mg 120 cápsulas" class="w-20 h-20 object-contain rounded-md bg-brand-white p-gutter-xs shrink-0">
                 <div class="flex flex-col gap-gutter-xs">
                   <span class="font-title text-title-md text-on-brand-black" data-design-text-token="title-md">Nitric Oxide Max™ 3000 mg</span>
                   <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">120 cápsulas de liberación rápida · Precursor L-Arginina</span>
@@ -709,7 +715,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         }
       }, 1000);
 
-      // Video mute toggle
+      // Video mute and play/pause toggles
       var video = document.getElementById('hero-video-desktop');
       var muteBtn = document.getElementById('toggle-mute-desktop');
       var muteIcon = document.getElementById('mute-icon-desktop');
@@ -717,6 +723,24 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         muteBtn.addEventListener('click', function () {
           video.muted = !video.muted;
           muteIcon.textContent = video.muted ? 'volume_off' : 'volume_up';
+        });
+      }
+
+      var playBtn = document.getElementById('toggle-play-desktop');
+      var playIcon = document.getElementById('play-icon-desktop');
+      if (playBtn && video && playIcon) {
+        playBtn.addEventListener('click', function () {
+          if (video.paused) {
+            video.play();
+          } else {
+            video.pause();
+          }
+        });
+        video.addEventListener('play', function () {
+          playIcon.textContent = 'pause';
+        });
+        video.addEventListener('pause', function () {
+          playIcon.textContent = 'play_arrow';
         });
       }
 
