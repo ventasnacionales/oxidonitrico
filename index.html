@@ -163,9 +163,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <!-- Sticky Urgency Bar -->
     <div class="sticky top-0 z-50 bg-brand-red text-on-brand-red border-b border-dark-outline-variant">
-      <div class="max-w-6xl mx-auto px-gutter-xl py-gutter-sm flex items-center justify-between gap-gutter-md">
-        <div class="flex items-center gap-gutter-sm">
-          <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_fire_department</span>
+      <div class="max-w-6xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-xs lg:py-gutter-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-xs sm:gap-gutter-md">
+        <div class="flex items-center gap-gutter-xs sm:gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">local_fire_department</span>
           <span class="font-label text-label-md" data-design-text-token="label-md">OFERTA RELÁMPAGO HOY: Solo quedan 7 frascos en inventario · Envíos a todo Colombia</span>
         </div>
         <div class="flex items-center gap-gutter-sm shrink-0">
@@ -177,21 +177,21 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <!-- Header Navigation -->
     <header class="bg-brand-black text-on-brand-black border-b border-dark-surface-container-high">
-      <div class="max-w-6xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
-        <a href="#portada" class="flex items-center gap-gutter-sm">
-          <span class="w-9 h-9 rounded-md bg-brand-red text-on-brand-red inline-flex items-center justify-center">
+      <div class="max-w-6xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-sm lg:py-gutter-md flex items-center justify-between gap-gutter-sm lg:gap-gutter-lg">
+        <a href="#portada" class="flex items-center gap-gutter-sm min-w-0">
+          <span class="w-9 h-9 rounded-md bg-brand-red text-on-brand-red inline-flex items-center justify-center shrink-0">
             <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bolt</span>
           </span>
-          <span class="font-display text-title-lg text-on-brand-black" data-design-text-token="title-lg">NITRIC OXIDE MAX</span>
+          <span class="font-display text-title-lg text-on-brand-black truncate" data-design-text-token="title-lg">NITRIC OXIDE MAX</span>
         </a>
 
-        <nav class="flex items-center gap-gutter-lg" aria-label="Navegación principal">
+        <nav class="hidden md:flex items-center gap-gutter-lg" aria-label="Navegación principal">
           <a href="#ciencia" class="font-label text-label-md text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">Cómo funciona</a>
           <a href="#beneficios" class="font-label text-label-md text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">Beneficios</a>
           <a href="#paquetes" class="font-label text-label-md text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-md">Paquetes</a>
         </nav>
 
-        <a href="#wompi-checkout" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="group inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-brand-red text-on-brand-red font-label hover:bg-light-primary active:scale-95 transition-transform duration-cta-impulse ease-cta-impulse">
+        <a href="#wompi-checkout" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="group inline-flex items-center justify-center gap-gutter-xs sm:gap-gutter-sm px-gutter-md lg:px-gutter-lg py-gutter-sm rounded-md bg-brand-red text-on-brand-red font-label hover:bg-light-primary active:scale-95 transition-transform duration-cta-impulse ease-cta-impulse shrink-0">
           <span class="font-label text-label-md" data-design-text-token="label-md">Ir al pago Wompi</span>
           <span class="material-symbols-outlined text-title-md group-hover:translate-x-1 transition-transform duration-cta-impulse ease-cta-impulse" aria-hidden="true">arrow_forward</span>
         </a>
@@ -202,27 +202,27 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <!-- 1. HERO PORTADA CON VIDEO -->
       <section id="portada" class="relative bg-brand-black text-on-brand-black overflow-hidden border-b border-dark-surface-container-high">
-        <div class="max-w-6xl mx-auto px-gutter-xl py-section grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="max-w-6xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-xl lg:py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
 
           <!-- Left Column: Copy & Didactic Animated CTAs -->
-          <div class="col-span-6 flex flex-col gap-gutter-lg">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md lg:gap-gutter-lg">
             <div class="flex items-center gap-gutter-sm">
               <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-high text-on-brand-black border border-dark-outline-variant font-label">
-                <span class="material-symbols-outlined text-label-md text-dark-primary" aria-hidden="true">verified</span>
+                <span class="material-symbols-outlined text-label-md text-dark-primary shrink-0" aria-hidden="true">verified</span>
                 <span class="font-label text-label-sm" data-design-text-token="label-sm">PIPING ROCK ORIGINAL · 3000 MG POR PORCIÓN</span>
               </span>
             </div>
 
-            <h1 class="font-display text-display-lg text-on-brand-black text-balance" data-design-text-token="display-lg">
+            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-brand-black text-balance" data-design-text-token="display-lg">
               Recupera tu confianza, flujo y potencia en cada momento
             </h1>
 
-            <p class="font-body text-body-lg text-dark-on-surface max-w-prose text-pretty" data-design-text-token="body-lg">
+            <p class="font-body text-body-md lg:text-body-lg text-dark-on-surface max-w-prose text-pretty" data-design-text-token="body-lg">
               Precursor de Óxido Nítrico de rápida absorción (120 cápsulas). Relaja el músculo liso vascular, multiplica la circulación y eleva tu rendimiento físico e íntimo desde los primeros días.
             </p>
 
             <!-- Price & Urgency Strip -->
-            <div class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm lg:gap-gutter-md">
               <div class="flex flex-col gap-gutter-xs">
                 <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">PRECIO ESPECIAL HOY (1 FRASCO · 120 CÁPSULAS)</span>
                 <div class="flex items-baseline gap-gutter-sm">
@@ -230,14 +230,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                   <span class="font-mono text-mono-md text-dark-on-surface-variant line-through tabular-nums" data-design-text-token="mono-md">$210.000</span>
                 </div>
               </div>
-              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-brand-red text-on-brand-red font-mono tabular-nums">
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-brand-red text-on-brand-red font-mono tabular-nums shrink-0">
                 <span class="font-label text-label-sm" data-design-text-token="label-sm">-24% HOY</span>
               </span>
             </div>
 
             <!-- Didactic Animated Buttons -->
-            <div class="flex flex-wrap items-center gap-gutter-md">
-              <a href="#paquetes" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="animate-cta-pulse group inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-md bg-brand-red text-on-brand-red font-label shadow-xl hover:bg-light-primary hover:-translate-y-0.5 active:scale-95 transition-transform duration-cta-impulse ease-cta-impulse focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-red">
+            <div class="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-gutter-md">
+              <a href="#paquetes" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="animate-cta-pulse group inline-flex items-center justify-center gap-gutter-sm px-gutter-lg lg:px-gutter-xl py-gutter-md rounded-md bg-brand-red text-on-brand-red font-label shadow-xl hover:bg-light-primary hover:-translate-y-0.5 active:scale-95 transition-transform duration-cta-impulse ease-cta-impulse focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-red">
                 <span class="material-symbols-outlined text-title-lg group-hover:scale-110 transition-transform duration-cta-impulse ease-cta-impulse" aria-hidden="true">shopping_bag</span>
                 <span class="font-label text-label-lg" data-design-text-token="label-lg">Elegir mi paquete y pedir ahora</span>
                 <span class="material-symbols-outlined text-title-md group-hover:translate-x-1 transition-transform duration-cta-impulse ease-cta-impulse" aria-hidden="true">arrow_forward</span>
@@ -250,7 +250,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
 
             <!-- Trust Micro-row -->
-            <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-xs">
+            <div class="flex flex-wrap items-center gap-gutter-md lg:gap-gutter-lg pt-gutter-xs">
               <div class="flex items-center gap-gutter-xs">
                 <span class="material-symbols-outlined text-title-md text-brand-red" aria-hidden="true">local_shipping</span>
                 <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">Envíos discretos a todo Colombia</span>
@@ -263,9 +263,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
 
           <!-- Right Column: Hero Video + Floating Product Bottle -->
-          <div class="col-span-6 relative">
+          <div class="lg:col-span-6 relative">
             <div class="rounded-xl overflow-hidden border-2 border-brand-red bg-dark-surface-container-low shadow-2xl relative">
-              <video id="hero-video-desktop" src="https://www.sotcarga.com/downloads/kaivie%20productos/10ok.mp4" autoplay muted loop playsinline class="w-full h-[500px] object-cover block"></video>
+              <video id="hero-video-desktop" src="https://www.sotcarga.com/downloads/kaivie%20productos/10ok.mp4" autoplay muted loop playsinline class="w-full h-72 sm:h-96 lg:h-[500px] object-cover block"></video>
 
               <!-- Video Controls Overlay -->
               <div class="absolute top-4 left-4 right-4 flex items-center justify-between gap-gutter-sm">
@@ -300,21 +300,21 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </section>
 
       <!-- 2. SECCIÓN CIENTÍFICA EN BLANCO (IMAGEN 1: DIAGRAMA VASCULAR) -->
-      <section id="ciencia" class="bg-light-surface-container-lowest text-light-on-surface py-section border-b border-light-outline-variant">
-        <div class="max-w-6xl mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-xl items-center">
+      <section id="ciencia" class="bg-light-surface-container-lowest text-light-on-surface py-gutter-xl lg:py-section border-b border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
 
           <!-- Left: Medical Diagram Image -->
-          <div class="col-span-6">
-            <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-gutter-md shadow-sm">
+          <div class="lg:col-span-6">
+            <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-gutter-sm lg:p-gutter-md shadow-sm">
               <img src="https://www.sotcarga.com/downloads/kaivie%20productos/1.jpg" alt="Diagrama médico de liberación de Óxido Nítrico: Antes músculo liso contraído y Después músculo liso relajado con aumento del flujo sanguíneo" class="w-full h-auto rounded-lg object-contain">
             </div>
           </div>
 
           <!-- Right: Step-by-Step Didactic Explanation -->
-          <div class="col-span-6 flex flex-col gap-gutter-lg">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
             <div class="flex flex-col gap-gutter-sm">
               <span class="font-label text-label-md text-brand-red" data-design-text-token="label-md">CIENCIA VASCULAR COMPROBADA</span>
-              <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
                 ¿Cómo despierta el Óxido Nítrico tu flujo sanguíneo?
               </h2>
               <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
@@ -355,8 +355,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
 
             <div>
-              <a href="#paquetes" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="group inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-brand-black text-on-brand-black font-label hover:bg-brand-red active:scale-95 transition-transform duration-cta-impulse ease-cta-impulse">
-                <span data-design-text-token="label-lg">Quiero probar este efecto hoy</span>
+              <a href="#paquetes" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="group w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-brand-black text-on-brand-black font-label hover:bg-brand-red active:scale-95 transition-transform duration-cta-impulse ease-cta-impulse">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Quiero probar este efecto hoy</span>
                 <span class="material-symbols-outlined text-title-md group-hover:translate-x-1 transition-transform duration-cta-impulse ease-cta-impulse" aria-hidden="true">arrow_forward</span>
               </a>
             </div>
@@ -366,14 +366,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </section>
 
       <!-- 3. SECCIÓN BENEFICIOS Y CONFIANZA (IMAGEN 2: LIFESTYLE PROMO) -->
-      <section id="beneficios" class="bg-brand-black text-on-brand-black py-section border-b border-dark-surface-container-high">
-        <div class="max-w-6xl mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-xl items-center">
+      <section id="beneficios" class="bg-brand-black text-on-brand-black py-gutter-xl lg:py-section border-b border-dark-surface-container-high">
+        <div class="max-w-6xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
 
           <!-- Left: Benefits Copy -->
-          <div class="col-span-7 flex flex-col gap-gutter-lg">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
             <div class="flex flex-col gap-gutter-sm">
-              <span class="font-label text-label-md text-brand-red" data-design-text-token="label-md">BIENESTAR Y RENDIMIENTO MASCULINO</span>
-              <h2 class="font-headline text-headline-lg text-on-brand-black text-balance" data-design-text-token="headline-lg">
+              <span class="font-label text-label-md text-dark-primary" data-design-text-token="label-md">BIENESTAR Y RENDIMIENTO MASCULINO</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-brand-black text-balance" data-design-text-token="headline-lg">
                 Deja atrás las dudas y vuelve a disfrutar con seguridad
               </h2>
               <p class="font-body text-body-md text-dark-on-surface text-pretty" data-design-text-token="body-md">
@@ -381,7 +381,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </p>
             </div>
 
-            <div class="grid grid-cols-2 gap-gutter-md">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
               <div class="rounded-lg bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
                 <span class="material-symbols-outlined text-headline-md text-brand-red" aria-hidden="true">favorite</span>
                 <h3 class="font-title text-title-md text-on-brand-black" data-design-text-token="title-md">Circulación intensa</h3>
@@ -409,7 +409,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
 
           <!-- Right: Promo Poster Image -->
-          <div class="col-span-5">
+          <div class="lg:col-span-5">
             <div class="rounded-xl overflow-hidden border border-dark-outline-variant bg-dark-surface-container-low shadow-2xl">
               <img src="https://www.sotcarga.com/downloads/kaivie%20productos/2.png" alt="Óxido Nítrico Max: Recupera tu confianza y vuelve a disfrutar" class="w-full h-auto object-cover block">
             </div>
@@ -419,14 +419,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </section>
 
       <!-- 4. PAQUETES DE 1, 2 Y 3 FRASCOS (SELECCIÓN DIDÁCTICA) -->
-      <section id="paquetes" class="bg-light-surface-container-lowest text-light-on-surface py-section border-b border-light-outline-variant">
-        <div class="max-w-6xl mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+      <section id="paquetes" class="bg-light-surface-container-lowest text-light-on-surface py-gutter-xl lg:py-section border-b border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-lg lg:gap-gutter-xl">
 
           <div class="flex flex-col items-center text-center gap-gutter-sm max-w-2xl mx-auto">
             <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-brand-red text-on-brand-red font-label text-label-sm" data-design-text-token="label-sm">
               STOCK LIMITADO · LOTE DE DICIEMBRE
             </span>
-            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
               Elige tu tratamiento y asegura tu descuento hoy
             </h2>
             <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
@@ -435,7 +435,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
 
           <!-- 3-Column Bundle Grid -->
-          <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
 
             <!-- Bundle 1: 1 Frasco -->
             <article data-bundle="1" data-title="1 Frasco (120 cápsulas)" data-price="159900" data-price-formatted="$159.900 COP" data-shipping="Envío GRATIS hoy" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bundle-card rounded-xl bg-light-surface-container-lowest text-light-on-surface border-2 border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md cursor-pointer hover:border-brand-red transition-transform duration-cta-impulse ease-cta-impulse hover:-translate-y-1">
@@ -541,38 +541,38 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </section>
 
       <!-- 5. CONTENEDOR FINAL DE PAGO POR WOMPI -->
-      <section id="wompi-checkout" class="bg-brand-black text-on-brand-black py-section">
-        <div class="max-w-5xl mx-auto px-gutter-xl">
+      <section id="wompi-checkout" class="bg-brand-black text-on-brand-black py-gutter-xl lg:py-section">
+        <div class="max-w-5xl mx-auto px-gutter-md lg:px-gutter-xl">
 
           <div class="rounded-xl bg-light-surface-container-lowest text-light-on-surface border-2 border-brand-red shadow-2xl overflow-hidden">
 
             <!-- Wompi Header Banner -->
-            <div class="bg-brand-black text-on-brand-black px-gutter-xl py-gutter-lg border-b border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+            <div class="bg-brand-black text-on-brand-black px-gutter-md lg:px-gutter-xl py-gutter-md lg:py-gutter-lg border-b border-dark-outline-variant flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-sm sm:gap-gutter-md">
               <div class="flex items-center gap-gutter-md">
                 <span class="w-11 h-11 rounded-md bg-brand-red text-on-brand-red inline-flex items-center justify-center shrink-0">
                   <span class="material-symbols-outlined text-headline-md" aria-hidden="true">verified_user</span>
                 </span>
                 <div>
-                  <h2 class="font-headline text-headline-md text-on-brand-black" data-design-text-token="headline-md">Finaliza tu pedido con Wompi</h2>
+                  <h2 class="font-headline text-title-lg lg:text-headline-md text-on-brand-black" data-design-text-token="headline-md">Finaliza tu pedido con Wompi</h2>
                   <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Pasarela de pagos segura en Colombia · Respaldo Bancolombia</p>
                 </div>
               </div>
 
-              <div class="flex items-center gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm shrink-0">
                 <span class="w-2.5 h-2.5 rounded-full bg-brand-red inline-block"></span>
                 <span class="font-mono text-mono-md text-on-brand-black tabular-nums" data-design-text-token="mono-md">Reserva: 09:54 min</span>
               </div>
             </div>
 
             <!-- Wompi Body Grid -->
-            <div class="p-gutter-xl grid grid-cols-12 gap-gutter-xl">
+            <div class="p-gutter-md lg:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl">
 
               <!-- Left: Shipping & Payment Method (7 cols) -->
-              <form id="wompi-form-desktop" class="col-span-7 flex flex-col gap-gutter-lg">
+              <form id="wompi-form-desktop" class="lg:col-span-7 flex flex-col gap-gutter-lg">
                 <div class="flex flex-col gap-gutter-md">
                   <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">1. Datos de envío en Colombia</h3>
 
-                  <div class="grid grid-cols-2 gap-gutter-md">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
                     <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
                       <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Nombre completo</span>
                       <input type="text" required placeholder="Ej. Andrés Felipe Gómez" class="w-full rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface border border-light-outline px-gutter-md py-gutter-sm font-body text-body-md placeholder:text-light-on-surface-variant focus:border-brand-red focus:ring-1 focus:ring-brand-red focus:outline-none">
@@ -587,7 +587,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                     </label>
                   </div>
 
-                  <div class="grid grid-cols-2 gap-gutter-md">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
                     <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
                       <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Ciudad y Departamento</span>
                       <input type="text" required placeholder="Ej. Medellín, Antioquia" class="w-full rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface border border-light-outline px-gutter-md py-gutter-sm font-body text-body-md placeholder:text-light-on-surface-variant focus:border-brand-red focus:ring-1 focus:ring-brand-red focus:outline-none">
@@ -611,7 +611,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <!-- Wompi Payment Method Selector -->
                 <div class="flex flex-col gap-gutter-md">
                   <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">2. Elige tu medio de pago Wompi</h3>
-                  <div class="grid grid-cols-3 gap-gutter-sm">
+                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
                     <button type="button" data-wompi-method="pse" class="wompi-method-btn rounded-md bg-light-secondary-container text-light-on-secondary-container border-2 border-brand-red p-gutter-md text-left flex flex-col gap-gutter-xs transition-transform duration-state-change active:scale-95">
                       <span class="material-symbols-outlined text-title-lg text-brand-red" aria-hidden="true">account_balance</span>
                       <span class="font-title text-title-md" data-design-text-token="title-md">PSE / Nequi</span>
@@ -634,7 +634,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </form>
 
               <!-- Right: Order Summary & Wompi Pay Button (5 cols) -->
-              <div class="col-span-5 rounded-xl bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+              <div class="lg:col-span-5 rounded-xl bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-lg">
                 <div class="flex flex-col gap-gutter-md">
                   <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
                     <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Resumen de tu compra</h3>
@@ -642,7 +642,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                   </div>
 
                   <div class="flex items-center gap-gutter-md bg-light-surface-container-lowest p-gutter-sm rounded-md border border-light-outline-variant">
-                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDo5T-r6p3O6VMcdBgFjOgyzFmn4nBXG5fnAieU1ftq83az_Nwg1IZD3nNZlgzePT0iX464NiTgPJ5I4gH3uGpqvX07IVDC8i6UtFR_LIrs4g31gQ-L3ZxQlSAsgrfNsr8JswWJFgDGvWg99dX9BRqsKwI3wkVW-e_r5AlUcnczVVds_hF50FuOqkStbqogpINyxnCEm0HZ94hisr1q0E91I819OLRwHhFavyydyXQWgpOOXJ55Al2t2S8C" alt="Nitric Oxide Max" class="w-16 h-16 object-contain shrink-0" data-stitch-original-src="bb3a5e9db72c56d9===../../uploads/frascoon-f0de35.png">
+                    <img src="https://www.sotcarga.com/downloads/kaivie%20productos/frascoon.png" alt="Nitric Oxide Max" class="w-16 h-16 object-contain shrink-0">
                     <div class="flex flex-col gap-gutter-xs">
                       <span id="summary-title-desktop" class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">1 Frasco (120 cápsulas)</span>
                       <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Nitric Oxide Max™ 3000 mg</span>
@@ -693,7 +693,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <!-- Footer -->
     <footer class="bg-brand-black text-dark-on-surface-variant border-t border-dark-surface-container-high py-gutter-lg">
-      <div class="max-w-6xl mx-auto px-gutter-xl flex items-center justify-between gap-gutter-md">
+      <div class="max-w-6xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-center sm:text-left">
         <span class="font-body text-body-sm" data-design-text-token="body-sm">© 2026 Nitric Oxide Max Colombia · Envíos garantizados</span>
         <span class="font-body text-body-sm" data-design-text-token="body-sm">Suplemento dietario · Compra segura con Wompi</span>
       </div>
